@@ -1,0 +1,34 @@
+/**:
+  ros__parameters:
+    grid_map_topic: "/lesta/prediction/traversability"
+
+    # ROS 2 parameter files cannot store a list of dictionaries, so the
+    # visualizations are listed by name and configured in their own sections
+    # (this mirrors the ROS 1 "<name>/<type>/<params>" structure).
+    grid_map_visualizations:
+      - "/lesta/prediction/traversability_cloud"
+      - "/lesta/feature/surface_normals"
+      - "/lesta/prediction/map_region"
+
+    # Point cloud
+    "/lesta/prediction/traversability_cloud":
+      type: point_cloud
+      params:
+        layer: elevation
+
+    # Surface normals
+    "/lesta/feature/surface_normals":
+      type: vectors
+      params:
+        layer_prefix: feature/normal_
+        position_layer: elevation
+        scale: 0.2
+        line_width: 0.010
+        color: 15600153 # red
+
+    # Map region
+    "/lesta/prediction/map_region":
+      type: map_region
+      params:
+        color: 10526880  # light blue
+        line_width: 0.03

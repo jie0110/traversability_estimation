@@ -1,0 +1,32 @@
+/**:
+  ros__parameters:
+    node:
+      lidarscan_topic: "/lio/cloud_base"
+      map_publish_rate: 10.0             # [Hz]
+      pose_update_rate: 10.0             # [Hz]
+      remove_backpoints: true            # [bool], Remove remoter points
+      debug_mode: false
+
+    frame_id:
+      robot_frame: "base"
+      map_frame: "map"
+
+    height_mapper:
+      estimator_type: "StatMean"   # ["StatMean", "KalmanFilter", "MovingAverage"]
+      frame_id: "map"
+      map_length_x: 10.0                 # [meter]
+      map_length_y: 10.0                 # [meter]
+      grid_resolution: 0.1               # [meter]
+      min_height_threshold: -0.6         # [meter]
+      max_height_threshold: 0.5          # [meter]
+
+    traversability_network:
+      model_path: "/home/jiewang/terrain_analysis/lesta_ros2_ws/src/lesta_ros2/checkpoints/20251120_093925/epoch_12.pt"   # "~" and "$HOME" are expanded
+      input_dimension: 4
+      feature_fields:
+        - step
+        - slope
+        - roughness
+        - curvature
+        # - elevation_variance
+      binary_threshold: 0.5
