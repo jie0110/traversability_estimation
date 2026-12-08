@@ -3,8 +3,9 @@
 <package format="3">
   <name>height_mapping_core</name>
   <version>0.2.0</version>
-  <description>Core height mapping library (grid map based elevation mapping, ROS 2 port)</description>
-  <maintainer email="tre0430@korea.ac.kr">Ikhyeon Cho</maintainer>
+  <!-- Package metadata modified for this project. -->
+  <description>Grid-based elevation mapping library</description>
+  <maintainer email="1261620820@qq.com">jie wang</maintainer>
   <license>Apache-2.0</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>

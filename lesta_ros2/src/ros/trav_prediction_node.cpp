@@ -76,7 +76,7 @@ void TravPredictionNode::initializeTimers() {
       std::chrono::duration<double>(1.0 / cfg_.map_pub_rate),
       std::bind(&TravPredictionNode::publishMaps, this));
 
-  // Timers are started when the first pointcloud arrives (as in the ROS 1 version)
+  // Start pose updates on the first scan and publishing on the first map update.
   pose_update_timer_->cancel();
   map_publish_timer_->cancel();
 }

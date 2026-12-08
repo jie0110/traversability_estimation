@@ -3,8 +3,7 @@
     grid_map_topic: "/lesta/prediction/traversability"
 
     # ROS 2 parameter files cannot store a list of dictionaries, so the
-    # visualizations are listed by name and configured in their own sections
-    # (this mirrors the ROS 1 "<name>/<type>/<params>" structure).
+    # visualizations are listed by name and configured in their own sections.
     grid_map_visualizations:
       - "/lesta/prediction/traversability_cloud"
       - "/lesta/feature/surface_normals"

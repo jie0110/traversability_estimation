@@ -75,7 +75,7 @@ void TravMappingNode::initializeTimers() {
       std::chrono::duration<double>(1.0 / cfg_.map_pub_rate),
       std::bind(&TravMappingNode::publishMaps, this));
 
-  // The timer is started when the first pointcloud arrives (as in the ROS 1 version)
+  // Start the timer after the first successful map update.
   map_publish_timer_->cancel();
 }
 

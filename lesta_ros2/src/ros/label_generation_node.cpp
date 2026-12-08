@@ -95,7 +95,7 @@ void LabelGenerationNode::initializeTimers() {
       std::chrono::duration<double>(1.0 / cfg_.map_pub_rate),
       std::bind(&LabelGenerationNode::publishLabelMap, this));
 
-  // Timers are started when the first pointcloud arrives (as in the ROS 1 version)
+  // Timers start when the first point cloud arrives.
   pose_update_timer_->cancel();
   map_publish_timer_->cancel();
 }

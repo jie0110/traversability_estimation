@@ -1,11 +1,4 @@
-/*
- * TraversabilityMapper.h
- *
- *  Created on: Feb 15, 2025
- *      Author: Ikhyeon Cho
- *	 Institute: Korea Univ. ISR (Intelligent Systems & Robotics) Lab
- *       Email: tre0430@korea.ac.kr
- */
+// Modified for this project.
 
 #pragma once
 

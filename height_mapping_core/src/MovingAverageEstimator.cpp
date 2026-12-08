@@ -1,11 +1,4 @@
-/*
- * MovingAverageEstimator.cpp
- *
- *  Created on: Apr 2, 2024
- *      Author: Ikhyeon Cho
- *	 Institute: Korea Univ. ISR (Intelligent Systems & Robotics) Lab
- *       Email: tre0430@korea.ac.kr
- */
+// Modified for this project.
 
 #include "height_mapping_core/height_estimators/MovingAverageEstimator.h"
 

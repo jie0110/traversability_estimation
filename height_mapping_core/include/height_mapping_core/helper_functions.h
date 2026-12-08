@@ -1,11 +1,4 @@
-/*
- * helper_functions.h
- *
- *  Created on: Nov 25, 2024
- *      Author: Ikhyeon Cho
- *	 Institute: Korea Univ. ISR (Intelligent Systems & Robotics) Lab
- *       Email: tre0430@korea.ac.kr
- */
+// Modified for this project.
 
 #pragma once
 
